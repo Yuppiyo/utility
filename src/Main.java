@@ -1,27 +1,17 @@
 public class Main {
 
     public static void main(String[] args) {
-        Book animalFarm = new Book("Animal Farm" ,  "George Orwell", 1945);
+        Author georgeOrwell = new Author("George", "Orwell");
+        Book animalFarm = new Book("Animal Farm", georgeOrwell, 1945);
         System.out.println("animalFarm.title = " + animalFarm.getTitle());
         System.out.println("animalFarm.year = " + animalFarm.getYear());
-        animalFarm.setYear(1946);
-        System.out.println("animalFarm.getYear() = " + animalFarm.getYear());
+        System.out.println("animalFarm.author = " + animalFarm.getAuthor().getName() + " " + animalFarm.getAuthor().getSurname());
 
-        Author orwell = new Author("George", "Orwell");
-        System.out.println("writer.name = " + orwell.getName());
-        System.out.println("writer.surname = " + orwell.getSurname());
-
-        Book idiot = new Book("idiot", "Fyodor Dostoevsky");
-        idiot.setTitle("idiot");
-        System.out.println("idiot.getTitle() = " + idiot.getTitle());
-        idiot.setYear(1869);
-        System.out.println("idiot.getYear()" + idiot.getYear());
-
-        Author Dostoevsky = new Author("Feyodor" , "Dostoevsky");
-        Dostoevsky.setName("Feyodor");
-        System.out.println("author.getName() = " + Dostoevsky.getName());
-        Dostoevsky.setSurname("Dostoevsky");
-        System.out.println("author.getSurname()" + Dostoevsky.getSurname());
+        Author fyodorDostoevsky = new Author("Feyodor", "Dostoevsky");
+        Book idiot = new Book("idiot", fyodorDostoevsky, 1869);
+        System.out.println("idiotFarm.title = " + idiot.getTitle());
+        System.out.println("idiot.year = " + idiot.getYear());
+        System.out.println("idiot.author = " + idiot.getAuthor().getName() + " " + idiot.getAuthor().getSurname());
     }
 }
 
