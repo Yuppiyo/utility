@@ -1,3 +1,4 @@
+import java.util.Objects;
 public class Main {
 
     public static void main(String[] args) {
@@ -14,6 +15,7 @@ public class Main {
         System.out.println("idiot.author = " + idiot.getAuthor().getName() + " " + idiot.getAuthor().getSurname());
     }
 }
+
 
 
 
